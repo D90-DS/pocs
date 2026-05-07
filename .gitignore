@@ -1,0 +1,17 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Runtime outputs
+runs/
+logs/
+.external/langfuse/

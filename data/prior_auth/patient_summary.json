@@ -1,0 +1,12 @@
+{
+  "patient_id": "synthetic-001",
+  "age": 47,
+  "diagnosis": "lumbar radiculopathy",
+  "symptoms": ["low back pain", "right leg numbness"],
+  "symptom_duration_weeks": 8,
+  "conservative_therapy_weeks": 6,
+  "conservative_therapy": ["physical therapy", "NSAIDs", "activity modification"],
+  "red_flags": [],
+  "neurologic_deficit_documented": true,
+  "prior_imaging": "none"
+}

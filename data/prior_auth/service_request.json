@@ -1,0 +1,7 @@
+{
+  "request_id": "req-lumbar-mri-001",
+  "service": "lumbar spine MRI without contrast",
+  "setting": "outpatient",
+  "ordering_provider": "synthetic-provider",
+  "diagnosis": "lumbar radiculopathy"
+}
